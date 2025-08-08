@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CopilotDiffPersistence">
+    <option name="pendingDiffs">
+      <map>
+        <entry key="$PROJECT_DIR$/app/src/main/java/com/example/yogacourse/data/firebase/FirebaseClassInstance.kt">
+          <value>
+            <PendingDiffInfo>
+              <option name="filePath" value="$PROJECT_DIR$/app/src/main/java/com/example/yogacourse/data/firebase/FirebaseClassInstance.kt" />
+              <option name="updatedContent" value="package com.example.yogacourse.data.firebase&#10;&#10;// Simple Firebase model for Class Instance - no Room annotations!&#10;data class FirebaseClassInstance(&#10;    val id: String = &quot;&quot;,&#10;    val courseId: String = &quot;&quot;,&#10;    val date: String = &quot;&quot;,&#10;    val teacherName: String = &quot;&quot;,&#10;    val comments: String = &quot;&quot;&#10;) {&#10;    // Empty constructor needed for Firebase&#10;    constructor() : this(&quot;&quot;, &quot;&quot;, &quot;&quot;, &quot;&quot;, &quot;&quot;)&#10;}" />
+            </PendingDiffInfo>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/app/src/main/java/com/example/yogacourse/data/firebase/FirebaseYogaCourse.kt">
+          <value>
+            <PendingDiffInfo>
+              <option name="filePath" value="$PROJECT_DIR$/app/src/main/java/com/example/yogacourse/data/firebase/FirebaseYogaCourse.kt" />
+              <option name="updatedContent" value="package com.example.yogacourse.data.firebase&#10;&#10;// Simple Firebase model for Yoga Course - no Room annotations!&#10;data class FirebaseYogaCourse(&#10;    val id: String = &quot;&quot;,&#10;    val dayOfWeek: String = &quot;&quot;,&#10;    val time: String = &quot;&quot;,&#10;    val capacity: Int = 0,&#10;    val duration: Int = 0,&#10;    val price: Double = 0.0,&#10;    val type: String = &quot;&quot;,&#10;    val description: String = &quot;&quot;&#10;) {&#10;    // Empty constructor needed for Firebase&#10;    constructor() : this(&quot;&quot;, &quot;&quot;, &quot;&quot;, 0, 0, 0.0, &quot;&quot;, &quot;&quot;)&#10;}" />
+            </PendingDiffInfo>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/app/src/main/java/com/example/yogacourse/presentation/ui/detail/ClassInstanceDetailActivity.kt">
+          <value>
+            <PendingDiffInfo>
+              <option name="filePath" value="$PROJECT_DIR$/app/src/main/java/com/example/yogacourse/presentation/ui/detail/ClassInstanceDetailActivity.kt" />
+            </PendingDiffInfo>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/app/src/main/java/com/example/yogacourse/presentation/utils/DayOfWeekKt.kt">
+          <value>
+            <PendingDiffInfo>
+              <option name="filePath" value="$PROJECT_DIR$/app/src/main/java/com/example/yogacourse/presentation/utils/DayOfWeekKt.kt" />
+            </PendingDiffInfo>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/app/src/main/res/layout/activity_class_instance_detail.xml">
+          <value>
+            <PendingDiffInfo>
+              <option name="filePath" value="$PROJECT_DIR$/app/src/main/res/layout/activity_class_instance_detail.xml" />
+            </PendingDiffInfo>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/build.gradle.kts">
+          <value>
+            <PendingDiffInfo>
+              <option name="filePath" value="$PROJECT_DIR$/build.gradle.kts" />
+              <option name="originalContent" value="// Top-level build file where you can add configuration options common to all sub-projects/modules.&#10;plugins {&#10;    alias(libs.plugins.android.application) apply false&#10;    alias(libs.plugins.kotlin.android) apply false&#10;}" />
+              <option name="updatedContent" value="// Top-level build file where you can add configuration options common to all sub-projects/modules.&#10;plugins {&#10;    alias(libs.plugins.android.application) apply false&#10;    alias(libs.plugins.kotlin.android) apply false&#10;    id(&quot;com.google.gms.google-services&quot;) version &quot;4.4.0&quot; apply false&#10;}" />
+            </PendingDiffInfo>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>

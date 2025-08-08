@@ -1,0 +1,61 @@
+<resources>
+    <string name="app_name">YogaCourse</string>
+    <string name="dateOfWeek">Day of Week</string>
+    <string-array name="dayOfWeekArray">
+        <item>Monday</item>
+        <item>Tuesday</item>
+        <item>Wednesday</item>
+        <item>Thursday</item>
+        <item>Friday</item>
+        <item>Saturday</item>
+        <item>Sunday</item>
+    </string-array>
+    <string name="time">Time</string>
+    <string-array name="time">
+        <item>6:00</item>
+        <item>7:00</item>
+        <item>8:00</item>
+        <item>9:00</item>
+        <item>10:00</item>
+        <item>11:00</item>
+        <item>12:00</item>
+        <item>13:00</item>
+        <item>14:00</item>
+        <item>15:00</item>
+        <item>16:00</item>
+        <item>17:00</item>
+        <item>18:00</item>
+        <item>19:00</item>
+        <item>20:00</item>
+        <item>21:00</item>
+        <item>22:00</item>
+    </string-array>
+    <string name="capacity">Capacity</string>
+    <string-array name="capacity">
+        <item>1</item>
+        <item>2</item>
+        <item>5</item>
+        <item>7</item>
+        <item>10</item>
+        <item>12</item>
+        <item>14</item>
+        <item>15</item>
+    </string-array>
+    <string name="price">Price</string>
+    <string name="duration">Duration</string>
+    <string-array name="duration">
+        <item>30</item>
+        <item>45</item>
+        <item>60</item>
+        <item>90</item>
+    </string-array>
+    <string name="classType">Class Type</string>
+    <string-array name="classType">
+        <item>Flow Yoga</item>
+        <item>Aerial Yoga</item>
+        <item>Family Yoga</item>
+    </string-array>
+    <string name="description">Description</string>
+    <string name="add_button">ADD</string>
+    <string name="clear_button">CLEAR</string>
+</resources>

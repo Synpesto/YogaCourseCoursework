@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "402469498115",
+    "firebase_url": "https://thinh-yoga-course-coursework-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "thinh-yoga-course-coursework",
+    "storage_bucket": "thinh-yoga-course-coursework.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:402469498115:android:e41e12a25c22b3f8780d36",
+        "android_client_info": {
+          "package_name": "com.example.yogacourse"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCjldClwYyaANlmOf2CNEFGmeC3KjMSIBY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
