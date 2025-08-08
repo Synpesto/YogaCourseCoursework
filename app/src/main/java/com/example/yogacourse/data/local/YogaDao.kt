@@ -2,6 +2,7 @@ package com.example.yogacourse.data.local
 import androidx.room.Dao
 import androidx.room.Delete
 import androidx.room.Insert
+import androidx.room.OnConflictStrategy
 import androidx.room.Query
 import androidx.room.Update
 import com.example.yogacourse.presentation.utils.DayOfWeek
@@ -9,8 +10,8 @@ import com.example.yogacourse.data.model.YogaEntity
 
 @Dao
 interface YogaDao {
-    @Insert
-    suspend fun insert(item: YogaEntity)
+    @Insert(onConflict = OnConflictStrategy.REPLACE)
+    suspend fun insert(item: YogaEntity): Long
 
     @Delete
     suspend fun delete(item: YogaEntity)

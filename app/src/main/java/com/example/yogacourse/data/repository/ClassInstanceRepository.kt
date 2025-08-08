@@ -3,33 +3,28 @@ package com.example.yogacourse.data.repository
 import com.example.yogacourse.data.local.ClassInstanceDao
 import com.example.yogacourse.data.model.ClassInstanceEntity
 import com.example.yogacourse.data.firebase.FirebaseSyncService
+import kotlin.text.insert
 
 class ClassInstanceRepository(
     private val dao: ClassInstanceDao,
     private val firebaseSync: FirebaseSyncService = FirebaseSyncService
 ) {
 
-    suspend fun insert(instance: ClassInstanceEntity) {
-        // Save to local database first
-        dao.insert(instance)
-
-        // Then sync to Firebase automatically
+    suspend fun insert(instance: ClassInstanceEntity): Long {
+        val id = dao.insert(instance)
         firebaseSync.addInstance(instance)
+        return id
     }
 
     suspend fun update(instance: ClassInstanceEntity) {
-        // Update local database first
         dao.update(instance)
 
-        // Then sync to Firebase automatically
         firebaseSync.updateInstance(instance)
     }
 
     suspend fun delete(instance: ClassInstanceEntity) {
-        // Delete from local database first
         dao.delete(instance)
 
-        // Then delete from Firebase automatically
         firebaseSync.deleteInstance(instance.id)
     }
 
@@ -37,6 +32,9 @@ class ClassInstanceRepository(
         return dao.getInstancesForCourse(courseId)
     }
 
+    suspend fun getInstancesByCourseId(courseId: Int): List<ClassInstanceEntity> {
+        return dao.getInstancesByCourseId(courseId)
+    }
     suspend fun searchByTeacher(name: String): List<ClassInstanceEntity> {
         return dao.searchByTeacher(name)
     }

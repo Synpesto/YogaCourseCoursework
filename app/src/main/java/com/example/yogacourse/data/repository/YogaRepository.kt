@@ -4,6 +4,7 @@ import com.example.yogacourse.data.local.YogaDao
 import com.example.yogacourse.data.model.YogaEntity
 import com.example.yogacourse.data.firebase.FirebaseSyncService
 import com.example.yogacourse.presentation.utils.DayOfWeek
+import kotlin.text.insert
 
 class YogaRepository(
     private val dao: YogaDao,
@@ -21,12 +22,10 @@ class YogaRepository(
         return dao.findByDay(dayOfWeek)
     }
 
-    override suspend fun insert(course: YogaEntity) {
-        // Save to local database first
-        dao.insert(course)
-
-        // Then sync to Firebase automatically
+    override suspend fun insert(course: YogaEntity): Long {
+        val id = dao.insert(course)
         firebaseSync.addCourse(course)
+        return id
     }
 
     override suspend fun insertAll(courses: List<YogaEntity>) {
@@ -34,18 +33,14 @@ class YogaRepository(
     }
 
     override suspend fun update(course: YogaEntity) {
-        // Update local database first
         dao.update(course)
 
-        // Then sync to Firebase automatically
         firebaseSync.updateCourse(course)
     }
 
     override suspend fun delete(course: YogaEntity) {
-        // Delete from local database first
         dao.delete(course)
 
-        // Then delete from Firebase automatically
         firebaseSync.deleteCourse(course.id)
     }
 }
